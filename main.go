@@ -56,7 +56,7 @@ var weatherArt = map[string]string{
   _ - _ - _ 
  _ - _ - _ - 
 	`,
-	"Patchy rain": `
+	"rain": `
       .--.
    .-(    ).
   (____.___
